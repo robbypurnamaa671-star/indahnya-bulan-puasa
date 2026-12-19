@@ -69,4 +69,4 @@ Aplikasi ini bukan fatwa. Untuk zakat, fidyah, dan penentuan hari raya, rujuk le
 
 ## Catatan
 
-APK belum dibangun di lingkungan pembuatan karena server Android SDK (dl.google.com) tidak bisa diakses; kode Java widget sudah diuji kompilasi terhadap Android API 34. Build pertama di Android Studio akan mengunduh Gradle & SDK.
+APK debug (`indahnya-bulan-puasa-debug.apk`) sudah dibangun dan diperiksa: tanpa izin `INTERNET`, targetSdk 36. Untuk Play Store tetap buat App Bundle bertanda tangan dengan keystore Anda sendiri di Android Studio. Build pertama di Android Studio akan mengunduh Gradle & SDK.
