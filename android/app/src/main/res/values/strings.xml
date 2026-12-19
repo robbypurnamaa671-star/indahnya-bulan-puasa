@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Indahnya Bulan Puasa</string>
+    <string name="title_activity_main">Indahnya Bulan Puasa</string>
+    <string name="package_name">id.indahnyabulanpuasa.app</string>
+    <string name="custom_url_scheme">id.indahnyabulanpuasa.app</string>
+    <string name="widget_description">Hitung mundur waktu shalat, imsak, dan berbuka</string>
+</resources>
